@@ -1,4 +1,3 @@
-# Zadatak 2
 Napisana je prva verzija analize sistema sa
 pratećim dijagramima. Svaki član tima ubacio je
 opis bar jednog slučaja upotrebe.
