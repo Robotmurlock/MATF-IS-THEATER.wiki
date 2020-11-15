@@ -42,10 +42,13 @@ opis bar jednog slučaja upotrebe.
 
 ## Ognjen Milinković 1008/2020
 **Urađeno za ovaj zadatak:** 
-- TODO...
+- Završena prva verzija opisa slučaja upotrebe "Vodjenje finansija i dijagram tog slučaja upotrebe.
 
 **Planirano za naredni zadatak:**
-- TODO...
+- Završetak analize sistema sa ostalim članovima tima
+- Detaljno razrađen slučaj upotrebe "Vodjenje finansija"
+- Dodavanje pratećih dijagrama.
+
 
 ## Plan za naredni zadatak na nivou celog tima
 - Razrešavanje konflikata između slučajeva upotrebe;
