@@ -43,11 +43,12 @@ Završeni su dijagrami za analizu sistema.
 
 ## Ognjen Milinković 1008/2020
 **Urađeno za ovaj zadatak:** 
-- 
-- 
+- Dorađen slučaj upotrebe vođenje finansija
+- Dodat dijagram aktivnosti celog slučaja
+- Dodati dijagrami sekvenci za svaki podslučaj
 
 **Planirano za naredni zadatak:**
-- ...
+- Priprema modela baze podataka sa ostalim članovima tima.
 
 
 ## Plan za naredni zadatak na nivou celog tima
