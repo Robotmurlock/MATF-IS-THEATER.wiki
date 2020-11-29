@@ -43,7 +43,8 @@ Završeni su dijagrami za analizu sistema.
 
 ## Ognjen Milinković 1008/2020
 **Urađeno za ovaj zadatak:** 
-- ...
+- 
+- 
 
 **Planirano za naredni zadatak:**
 - ...
