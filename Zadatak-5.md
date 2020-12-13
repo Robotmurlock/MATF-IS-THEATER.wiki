@@ -18,10 +18,12 @@ Napisan je predlog arhitekture sistema
 
 ## Nikola Vuković 1090/2020
 **Urađeno za ovaj zadatak:**
-- ...
+- Poboljšanje modela baze podataka
+- Dodata sekcija vezana za poglede
 
 **Planirano za naredni zadatak:**
-- ...
+- Rad na prototipu
+
 
 ## Momir Adžemović 1005/2020
 **Urađeno za ovaj zadatak:**
@@ -34,8 +36,7 @@ Napisan je predlog arhitekture sistema
 
 ## Ognjen Milinković 1008/2020
 **Urađeno za ovaj zadatak:**
-- Poboljšanje modela baze podataka
-- Dodata sekcija vezana za poglede
+- ...
 
 **Planirano za naredni zadatak:**
-- Rad na prototipu
+- ...
